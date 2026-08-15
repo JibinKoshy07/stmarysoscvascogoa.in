@@ -137,6 +137,7 @@ a:hover { color: var(--maroon-dark); }
   min-height: 82vh;
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   overflow: hidden;
   color: var(--white);
 }
@@ -155,9 +156,10 @@ a:hover { color: var(--maroon-dark); }
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 760px;
+  max-width: 620px;
   padding-top: 60px;
   padding-bottom: 80px;
+  text-align: left;
 }
 .hero-eyebrow {
   font-size: 13px;
